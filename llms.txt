@@ -10,3 +10,5 @@ Start with README.md. For assumptions and results see science/README.md.
 - learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
 - references/README.md and references/works.json — related results and limits.
 - verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
+
+For the extension beyond triangles see science/ring.md. It proves both minimum occupancies and consecutive lengths under fresh affine drift and connects the schedules to individual photon readout. Check the square with python3 verification/check_ring.py.

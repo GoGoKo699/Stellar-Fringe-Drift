@@ -9,4 +9,6 @@ Six photons can reveal twice the closure phase. Seven can tell the phase from it
 
 Each independent window has nine distinguishable slots. A slot holds one photon with probability ε and otherwise vacuum. Each telescope draws an independent uniform phase and an independent uniform phase increment per slot. The result allows ideal joint measurements and assumes fixed visibility between zero and one half. It counts windows including empty ones.
 
+For the nearest-neighbor ring, [When ten photons need eleven slots](ring.md) separates the number of occupied slots from the length of the window and gives schedules for every ring size.
+
 [Overview](../README.md) · [Related work](../references/README.md) · [Checks](../verification/README.md)
