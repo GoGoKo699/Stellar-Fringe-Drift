@@ -1,0 +1,12 @@
+# Closure phase under fringe drift
+
+Can an interferometer recover the phase around a triangle if each telescope has an unknown offset and fringe rate?
+Six photons can reveal twice the closure phase. Seven can tell the phase from its opposite. At fixed visibility this changes the number of faint windows needed for a decision from order ε⁻⁶ to order ε⁻⁷.
+Each independent window has nine distinguishable slots. A slot holds one photon with probability ε and otherwise vacuum. Each telescope draws an independent uniform phase and an independent uniform phase increment per slot. The result allows ideal joint measurements and assumes fixed visibility between zero and one half. It counts windows including empty ones.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/circulation.md — the two balance conditions at each telescope
+- science/precision.md — the different costs of precision and resolving the opposite phase
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
