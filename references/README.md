@@ -12,10 +12,19 @@ Zhenning Liu and coauthors. The authors report a three-photon threshold in a com
 
 ### [Closure phase on a ring of telescopes](https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md)
 
-Ruge Lin. A ring with many telescopes in one stable window permits pilot calibration. Here the number of sites is three, and a new drift draw in every window prevents pooling a common pilot.
+Ruge Lin. The stable ring supplies the nearest-neighbor state and two-port measurements. Here the ring size is fixed and a new drift draw in every window prevents pooling a common pilot.
 
 ### [Reading phase noise from weak qubits](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md)
 
 Ruge Lin. Balanced temporal coherences distinguish laws of a phase process in a qubit stream. Here the nuisance law is fixed and known. A closure angle remains after balancing both occupation and time at every telescope.
 
+### [The Intersection Spectrum of Skolem Sequences and its Applications to λ-Fold Cyclic Triple Systems](https://arxiv.org/pdf/1303.3421#page=3)
+
+Nabil Shalaby and Daniela Silvesan. Version 2, Theorems 2.1–2.2 and the difference triples following Theorem 2.11. The Skolem and O’Keefe existence results supply the ordinary and hooked pairings. The extra singleton, shifted construction and optical window thresholds are derived here.
+
+The [ring schedules](../science/ring.md) determine which products can carry phase. The [receiver and window bounds](https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/main/science/affine.md) give the individual photon implementation.
+
 These comparisons cover the stated problems and assumptions. They do not establish priority over all related work.
+
+The linked companion proof `Stellar-Closure-Phase/science/affine.md` has SHA-256
+`d33f47db49777b91f69f16521fe40c300bb2a3a13a0bf2b9a62191591a65cc44`.
